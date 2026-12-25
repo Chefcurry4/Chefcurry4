@@ -1,6 +1,7 @@
 <a href="flow/README.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/orca-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/orca-light.svg">
     <img src="assets/orca-light.svg" width="100%" alt="An orca swims to the left. The water bends around its body and rolls up into vortices behind its tail.">
   </picture>
 </a>
