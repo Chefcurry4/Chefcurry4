@@ -11,6 +11,6 @@
 I'm Massimo, a mechanical engineer working where fluid dynamics meets machine learning. I studied at [Politecnico di Torino](https://www.polito.it/), [EPFL](https://www.epfl.ch/en/) and [TU Delft](https://www.tudelft.nl/en/), and researched AI for aerodynamics at [MIT](https://www.mit.edu/)'s [van Rees Lab](https://vanreeslab.mit.edu/). Outside of work, I'm usually playing basketball or chess, or hiking somewhere in nature.
 
 **[RealDoor](https://github.com/EmaRimoldi/realdoor)**<br>
-Checks a renter's documents before they apply for affordable housing, and shows the page behind every number. Built by a team of four, it won the RealPage challenge at the 2026 Hack-Nation Global AI Hackathon.
+Checks a renter's documents before they apply for affordable housing, and shows the page behind every number. Built by Antemyth's team in <24h, in Jul '26 it won 1st place at Hack-Nation Global AI Hackathon.
 
 [Website](https://massimoperfetti.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mperfetti4/) &nbsp;·&nbsp; [X](https://x.com/chefcurry4L) &nbsp;·&nbsp; [Email](mailto:massimoperfetti4@gmail.com)
