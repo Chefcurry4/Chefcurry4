@@ -6,8 +6,6 @@
   </picture>
 </a>
 
-<p align="right"><sub>The water is computed, not drawn. <a href="flow/README.md">How it works</a></sub></p>
-
 I'm Massimo, a mechanical engineer working where fluid dynamics meets machine learning. I studied at [Politecnico di Torino](https://www.polito.it/), [EPFL](https://www.epfl.ch/en/) and [TU Delft](https://www.tudelft.nl/en/), and researched AI for aerodynamics at [MIT](https://www.mit.edu/)'s [van Rees Lab](https://vanreeslab.mit.edu/). Outside of work, I'm usually playing basketball or chess, or hiking somewhere in nature.
 
 **[RealDoor](https://github.com/EmaRimoldi/realdoor)**<br>
