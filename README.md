@@ -13,9 +13,4 @@ I'm Massimo, a mechanical engineer working where fluid dynamics meets machine le
 **[RealDoor](https://github.com/EmaRimoldi/realdoor)**<br>
 Checks a renter's documents before they apply for affordable housing, and shows the page behind every number. Built by a team of four, it won the RealPage challenge at the 2026 Hack-Nation Global AI Hackathon.
 
-**[Wind farm forecasting](https://github.com/Chefcurry4/GML)**<br>
-Short-term power forecasts for every turbine in a wind farm, with the farm treated as a graph. A team project comparing three graph neural networks on open data from a real farm.
-
-I mostly write Python, C++ and TypeScript, with PyTorch, OpenFOAM, Nek5000 and Ansys.
-
 [Website](https://massimoperfetti.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mperfetti4/) &nbsp;·&nbsp; [X](https://x.com/chefcurry4L) &nbsp;·&nbsp; [Email](mailto:massimoperfetti4@gmail.com)
